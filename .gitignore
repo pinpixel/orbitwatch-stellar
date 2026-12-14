@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+report.json
+# Internal bounty-team files — do not publish to the public repo
+SUBMIT.md
+RINGKASAN.md
